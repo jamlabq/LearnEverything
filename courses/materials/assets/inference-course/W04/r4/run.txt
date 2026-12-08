@@ -1,0 +1,23 @@
+技术输出摘录；已移除原路径、进程号和实际设备身份，不是未经编辑的原始日志。
+
+W04 r4 · 2026-12-02
+
+源码 SHA-256 c0beb33519dcb5ca0da5d6b2fe5ef1078688617d24783a1a64720fe2d532e6e0
+
+两个平台各使用独立临时构建产物。PC: cargo build --quiet --offline --locked；Android: cargo build --quiet --offline --locked --release --target aarch64-linux-android。
+
+PC · 原入口 · exit 0
+Ok([5.0, -2.0])
+Err("err")
+Err("权重数量必须是列数的整数倍")
+Err("列数不能为 0")
+
+Android 测试设备 · 原入口 · exit 0
+Ok([5.0, -2.0])
+Err("err")
+Err("权重数量必须是列数的整数倍")
+Err("列数不能为 0")
+
+PC · 导师附加调用 · exit 0
+3x2 => Ok([10.0, 102.0, 6.0])
+zero rows, 3 cols, input length 2 => Ok([])

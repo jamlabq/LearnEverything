@@ -1,0 +1,19 @@
+技术输出摘录；已移除原路径、进程号和实际设备身份，不是未经编辑的原始日志。
+
+2026-12-02 · W04 r2
+
+PC · cargo build --quiet --offline --locked（使用独立临时 target-dir）
+退出码 101
+5 -2
+
+thread 'main' panicked at src/main.rs:23:44:
+called `Result::unwrap()` on an `Err` value: "err"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Android 测试设备 · cargo build --quiet --offline --locked --release --target aarch64-linux-android（使用独立临时 target-dir）
+退出码 101
+5 -2
+
+thread 'main' panicked at src/main.rs:23:44:
+called `Result::unwrap()` on an `Err` value: "err"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

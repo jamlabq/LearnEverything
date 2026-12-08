@@ -33,6 +33,7 @@ jobs:
       - name: Validate copied wiki content and local links
         run: |
           python3 -m unittest discover -s scripts/tests -v
+          python3 scripts/check_courses.py
           python3 scripts/check_wikis.py
       - name: Check whether Pages is enabled
         id: pages

@@ -8,3 +8,6 @@ _site/
 *.jou
 .DS_Store
 .venv/
+courses/materials/local/
+courses/materials/**/target/
+courses/materials/**/out/

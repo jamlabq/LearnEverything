@@ -18,7 +18,11 @@ def main():
                      if folder.is_dir() and not folder.name.startswith(('.', '_'))
                      and (folder / 'index.html').is_file())
     for folder in courses:
-        shutil.copytree(folder, OUTPUT / folder.name, ignore=EXCLUDED)
+        if folder.name == 'courses':
+            from build_courses import build as build_courses
+            build_courses(folder, OUTPUT / folder.name)
+        else:
+            shutil.copytree(folder, OUTPUT / folder.name, ignore=EXCLUDED)
         print(f'Published /{folder.name}/')
     if not courses:
         raise SystemExit('没有找到包含 index.html 的教程目录')

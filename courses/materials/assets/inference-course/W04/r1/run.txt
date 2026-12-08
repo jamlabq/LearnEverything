@@ -1,0 +1,27 @@
+技术输出摘录；已移除原路径、进程号和实际设备身份，不是未经编辑的原始日志。
+
+2026-12-02 Asia/Shanghai · W04/W09 r1 · 导师复查摘录
+rustc 1.95.0 (59807616e 2026-04-14)
+cargo 1.95.0 (f2d3ce0bd 2026-03-21)
+host x86_64-unknown-linux-gnu
+target aarch64-linux-android
+NDK 28.0.12433566-beta1
+linker aarch64-linux-android21-clang
+
+独立临时构建目录记作 <build>，临时设备路径记作 <device-file>。
+cargo build --offline --locked --target-dir <build>
+<build>/debug/w04
+5
+cargo build --offline --locked --target-dir <build> --release --target aarch64-linux-android -v
+ELF 64-bit LSB pie executable, ARM aarch64, dynamically linked, interpreter /system/bin/linker64
+Android release SHA-256 f53961b91cea81dcfa285056b6cf5c2c67fc84eec66619514fae8c969b53a90f
+与提交目录 target/aarch64-linux-android/release/w04 逐摘要核对一致。
+
+ro.product.cpu.abi arm64-v8a
+ro.build.version.release 16
+ro.build.version.sdk 36
+adb push <build>/aarch64-linux-android/release/w04 <device-file>
+adb shell chmod 700 <device-file>
+adb shell <device-file>
+5
+adb shell rm -f <device-file>

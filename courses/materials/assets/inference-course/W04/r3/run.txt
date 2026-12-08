@@ -1,0 +1,49 @@
+技术输出摘录；已移除原路径、进程号和实际设备身份，不是未经编辑的原始日志。
+
+W04 r3 · 2026-12-02
+
+源码 SHA-256 b462fada2e31193077e412f6d0527ec32ff903b36e6cc9059f8af2340bb4a1cc
+
+PC 构建 cargo build --quiet --offline --locked
+
+Android 构建 cargo build --quiet --offline --locked --release --target aarch64-linux-android
+
+构建使用独立临时 target-dir。导师探针在临时工程直接引入本次提交的源码，分别运行各组输入。
+
+PC 原入口 (exit 0)
+[5.0, -2.0]
+
+Android 测试设备 原入口 (exit 0)
+[5.0, -2.0]
+
+PC three-rows (exit 0)
+[10.0, 102.0, 6.0]
+
+PC short-input (exit 101)
+thread 'main' panicked at src/submitted.rs:17:37:
+called `Result::unwrap()` on an `Err` value: "err"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+PC extra-weight (exit 0)
+[5.0, -2.0]
+
+PC zero-cols (exit 101)
+thread 'main' panicked at src/submitted.rs:16:24:
+chunk size must be non-zero
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Android 测试设备 three-rows (exit 0)
+[10.0, 102.0, 6.0]
+
+Android 测试设备 short-input (exit 101)
+thread 'main' panicked at src/submitted.rs:17:37:
+called `Result::unwrap()` on an `Err` value: "err"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Android 测试设备 extra-weight (exit 0)
+[5.0, -2.0]
+
+Android 测试设备 zero-cols (exit 101)
+thread 'main' panicked at src/submitted.rs:16:24:
+chunk size must be non-zero
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

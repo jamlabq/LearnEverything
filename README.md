@@ -21,6 +21,8 @@
 | [无线之间 · WLAN 学习导航](https://jamlabq.github.io/LearnEverything/wlan/) | 18 组视频、21 篇文字选读、五阶段路线；从 Linux 数据包到 OFDM 与射频，含阅读指引、概念速查与本地记录 | [wlan/README.md](wlan/README.md) |
 | [OI Wiki 本站副本](https://jamlabq.github.io/LearnEverything/oi-wiki/) | 465 篇算法、数据结构与竞赛文章；本地公式、配图、代码和搜索 | [来源与许可](wiki-sources/README.md) |
 | [CS 自学指南本站副本](https://jamlabq.github.io/LearnEverything/cs-self-learning/) | 270 个中英文文档；完整学习规划、课程介绍与章节导航 | [来源与许可](wiki-sources/README.md) |
+| [Rust · Android 推理引擎](https://jamlabq.github.io/LearnEverything/inference/) | 60 个日历周、W01—W76；Rust、Qwen3-8B、NPU/HTP、Adreno Vulkan、NVIDIA CUDA、ARM CPU；完整课表、阅读、教学案例与源码 | [全部课程材料](courses/materials/README.md) |
+| [Android 系统性能](https://jamlabq.github.io/LearnEverything/system-performance/) | 24 周、P01—P24；系统机制、可信测量、热点/阻塞与持续优化；每周阅读、实验、输出和验收 | [课程维护说明](courses/README.md) |
 
 ## 目录与 URL 约定
 
@@ -36,6 +38,9 @@ LearnEverything/
 │   ├── labs/
 │   ├── workshops/
 │   └── scripts/
+├── inference/                # 推理引擎课程入口
+├── system-performance/       # 系统性能课程入口
+├── courses/                  # 两课完整 Markdown、代码、技术摘录与显式发布清单
 ├── wiki-sources/              # 两个 Wiki 的固定版本原始正文、图片、代码与许可
 ├── wiki-theme/                # 副本页面主题、本地公式引擎与补存的外部配图
 ├── requirements-wikis.txt     # 固定版本的 Wiki 构建依赖
@@ -69,6 +74,8 @@ LearnEverything/
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-wikis.txt
 .venv/bin/python scripts/build_pages.py
+.venv/bin/python -m unittest discover -s scripts/tests -v
+.venv/bin/python scripts/check_courses.py
 .venv/bin/python scripts/check_wikis.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
@@ -89,3 +96,9 @@ WLAN 学习导航位于 `http://localhost:8000/wlan/`；支持视频/文字、�
 发布器收集静态 HTML/CSS/JS 教程，并使用 MkDocs Material 编译两个 Wiki 副本。未来若有其他需要编译的前端项目，应添加对应构建步骤。
 
 各课 `build/`、Vivado 缓存、日志、`node_modules/` 不提交，也不发布。FPGA 的可下载实验 ZIP 与网页静态仿真数据保留在仓库中，浏览器无需安装 Vivado。
+
+## 两门工程课程的内容维护
+
+完整材料见 [课程总目录](courses/materials/README.md)，原有课表、逐周要求和阅读范围完整保留，W01—W04/W09 与 W10/W11、P01 的已有讲解可直接阅读。公开技术案例经过编辑，不包含个人档案、成绩、访谈、内部资料或实际设备身份；未来周次的独立讲义仍随学习展开。
+
+`courses/materials/local/` 仅在本地保存个人原件、成绩、模型、SDK 与完整日志。经过检查的教学材料才进入 Git 和 `courses/manifest.json`；构建器只发布清单中的文件，不能以未出现在网站上为由将隐私提交 Git。维护规则见 [courses/AGENTS.md](courses/AGENTS.md)。
