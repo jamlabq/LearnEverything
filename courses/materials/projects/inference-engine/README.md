@@ -4,6 +4,8 @@
 
 在课程材料根目录运行 `cargo run --manifest-path projects/inference-engine/Cargo.toml --example w04_matvec` 可查看矩阵向量乘法的正常输出和三种错误返回。[W04 技术案例](../../reading/推理引擎课程/作业/W04.md)
 
+运行 `cargo run --manifest-path projects/inference-engine/Cargo.toml --example next_word` 可查看从两层网络到四项词表逐步生成的完整数值链。该示例同时包含 `cargo test --manifest-path projects/inference-engine/Cargo.toml --example next_word` 所覆盖的形状错误、softmax 平移、三组分数和停止条件。
+
 ## 运行评分程序
 
 在课程材料根目录（`courses/materials/`）运行
