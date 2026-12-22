@@ -16,6 +16,8 @@ cargo run --manifest-path projects/inference-engine/Cargo.toml
 
 `src/main.rs` 是程序入口。`Cargo.toml` 和 `Cargo.lock` 随源码保存，构建产物位于已忽略的 `target/`。
 
+从 Rust 数值示例继续阅读 QNN 模型来源时，按[QAIRT/QNN 模型来源与生成链](../../reading/推理引擎课程/QAIRT-QNN-模型来源与生成链.md)追踪 `model.cpp/model.bin`、模型 `.so`、`qnn-net-run` 和 HTP backend 的职责；本目录不包含 SDK 或厂商二进制。
+
 ## 记录和材料
 
 - 审查后可公开的技术案例：`reading/推理引擎课程/作业/Wxx.md`。

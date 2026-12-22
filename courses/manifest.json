@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-22",
   "description": "仅包含已审查的公开教学材料；个人原件与进度不发布",
   "files": [
     "README.md",
@@ -44,6 +44,7 @@
     "reading/推理引擎课程/作业/W04.md",
     "reading/推理引擎课程/作业/W10.md",
     "reading/推理引擎课程/从乘加到选词.md",
+    "reading/推理引擎课程/QAIRT-QNN-模型来源与生成链.md",
     "reading/推理引擎课程/提交规范.md",
     "reading/推理引擎课程/第01课-起点与首次提交.md",
     "reading/推理引擎课程/阅读路线.md",

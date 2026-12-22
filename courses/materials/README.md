@@ -14,6 +14,7 @@ Rust 主机程序；Qualcomm NPU/HTP → Adreno Vulkan / NVIDIA CUDA → ARM CPU
 - [分阶段阅读路线与停止位置](reading/推理引擎课程/阅读路线.md) · [R0—R15 必读资源与选读](reading/Android推理引擎-必读资源.md)
 - [第 01 课](reading/推理引擎课程/第01课-起点与首次提交.md) · [输入怎样变成输出](reading/AI推理入门-输入怎样变成输出.md)
 - [从乘加到选词：两层网络与逐步生成](reading/推理引擎课程/从乘加到选词.md)
+- [QAIRT/QNN：模型来源与生成链](reading/推理引擎课程/QAIRT-QNN-模型来源与生成链.md)
 - [W01 评分与工具链](reading/推理引擎课程/作业/W01.md) · [W02 评分函数](reading/推理引擎课程/作业/W02.md) · [W03 切片与点积](reading/推理引擎课程/作业/W03.md) · [W04/W09 矩阵布局与 Android](reading/推理引擎课程/作业/W04.md)
 - [W10/W11：QNN 工具来源、HTP 小图与输出核验](reading/推理引擎课程/作业/W10.md)
 - [Rust 源码与运行命令](projects/inference-engine/README.md) · [技术输出摘录](assets/inference-course/README.md)
@@ -82,6 +83,7 @@ Rust 主机程序；Qualcomm NPU/HTP → Adreno Vulkan / NVIDIA CUDA → ARM CPU
 | [reading/推理引擎课程/作业/W04.md](reading/推理引擎课程/作业/W04.md) | 保留 r1—r4 技术问题、解释与数值；实际设备身份和个人对话移除 |
 | [reading/推理引擎课程/作业/W10.md](reading/推理引擎课程/作业/W10.md) | 保留工具说明、命令与样例形状；移除具体设备/制品身份，明确环境准备前置 |
 | [reading/推理引擎课程/从乘加到选词.md](reading/推理引擎课程/从乘加到选词.md) | 公开桥接讲义；用固定数值连接 ReLU、候选打分、softmax、查表和停止条件 |
+| [reading/推理引擎课程/QAIRT-QNN-模型来源与生成链.md](reading/推理引擎课程/QAIRT-QNN-模型来源与生成链.md) | 公开 QAIRT/QNN example 来源、模型生成链、构图主线和 HTP 证据边界；不包含 SDK 或模型制品 |
 | [reading/推理引擎课程/提交规范.md](reading/推理引擎课程/提交规范.md) | 课程正文；整理公开引用与运行路径 |
 | [reading/推理引擎课程/第01课-起点与首次提交.md](reading/推理引擎课程/第01课-起点与首次提交.md) | 课程正文；整理公开引用与运行路径 |
 | [reading/推理引擎课程/阅读路线.md](reading/推理引擎课程/阅读路线.md) | 课程正文；整理公开引用与运行路径 |
